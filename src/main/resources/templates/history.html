@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Historik</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<h1>Historik</h1>
+
+<div th:each="message : ${messages}">
+
+    <h3>Fråga</h3>
+
+    <p th:text="${message.question}"></p>
+
+    <h3>Svar</h3>
+
+    <p th:text="${message.answer}"></p>
+
+    <hr>
+
+</div>
+
+<a href="/">
+    Tillbaka
+</a>
+
+</body>
+</html>

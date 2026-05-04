@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Gemini Chat</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<h1>Gemini Chat</h1>
+
+<form action="/ask" method="post">
+
+    <input type="text"
+           name="prompt"
+           placeholder="Skriv fråga">
+
+    <button type="submit">
+        Skicka
+    </button>
+
+</form>
+
+<h2>Svar</h2>
+
+<p th:text="${answer}"></p>
+
+<a href="/history">
+    Visa historik
+</a>
+
+</body>
+</html>
